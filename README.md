@@ -24,7 +24,7 @@ index.html          Shell, meta tags, fonts
 src/
   main.js           Router, EN/AR copy, page markup, reveal-on-scroll
   stage.js          The interactive celebration: animation, sparks, synthesised roar
-  celebrant.js      The figure, as the same SVG the app and the Figma file use
+  celebrant.js      GENERATED — mirrored from the app repo's tool/figure/
   style.css         The whole design system, in one hand-written sheet
 public/
   favicon.svg
@@ -44,6 +44,13 @@ on `:root`.
 All four render from `src/main.js`; the host must fall back to
 `index.html` for unknown paths (`netlify.toml` and `public/_redirects`
 both do this).
+
+### The figure is generated
+
+`src/celebrant.js` is not hand-written. The app repo owns the figure in
+`tool/figure/figure.js`; its `sync_figure.py` writes both the Flutter
+geometry and this file, so the site and the app can never disagree about
+the celebrant. Edit it there, run the script, copy the result across.
 
 ### Notes
 

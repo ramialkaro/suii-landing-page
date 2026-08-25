@@ -146,10 +146,10 @@ const steps = [
 ]
 
 const styles = [
-  ['Home', 'Free', '#f5c518', 'rgba(245,197,24,.3)', false],
-  ['Away', 'Free', '#e8eef8', 'rgba(232,238,248,.22)', false],
-  ['Night', 'Unlocked at 100', '#7c6cff', 'rgba(124,108,255,.3)', true],
-  ['Champion', 'Unlocked at 500', '#1fd67a', 'rgba(31,214,122,.28)', true],
+  ['home', 'Home', 'Free', 'rgba(245,197,24,.3)', false],
+  ['away', 'Away', 'Free', 'rgba(232,238,248,.22)', false],
+  ['night', 'Night', 'Unlocked at 100', 'rgba(124,108,255,.3)', true],
+  ['champion', 'Champion', 'Unlocked at 500', 'rgba(31,214,122,.28)', true],
 ]
 
 const stats = [
@@ -270,10 +270,10 @@ const homepage = () => `
         <p>Free styles to start with, more unlocked by the celebrations you rack up.</p>
       </div>
       <div class="style-grid">
-        ${styles.map(([name, note, solid, tint, locked]) => `
-        <article class="style-card${locked ? ' locked' : ''}" style="--tint:${tint};--tint-solid:${solid}">
+        ${styles.map(([id, name, note, tint, locked]) => `
+        <article class="style-card${locked ? ' locked' : ''}" style="--tint:${tint}">
           ${locked ? '<span class="lock">Locked</span>' : ''}
-          <figure>${celebrantSVG()}</figure>
+          <figure>${celebrantSVG(id)}</figure>
           <b>${name}</b><small>${note}</small>
         </article>`).join('')}
       </div>

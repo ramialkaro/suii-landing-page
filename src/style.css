@@ -110,15 +110,9 @@ body.nav-open{overflow:hidden}
 .spark{position:absolute;left:50%;top:78%;width:6px;height:6px;border-radius:50%;background:var(--gold);pointer-events:none;opacity:0}
 
 /* The celebrant. Stylized figure — silhouette, not a likeness. */
-.celebrant{position:absolute;left:50%;bottom:13%;width:128px;translate:-50% 0;transform-origin:50% 100%}
+.celebrant{position:absolute;left:50%;bottom:12%;width:126px;translate:-50% 0;transform-origin:50% 100%}
 .celebrant svg{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 26px rgba(0,0,0,.65))}
-.celebrant .body{fill:var(--ink)}
-.celebrant .kit{fill:var(--gold)}
-.celebrant .legs path,.celebrant .arms path,
-.style-card .legs path,.style-card .arms path{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round}
-.celebrant .legs path,.style-card .legs path{stroke-width:12}
-.celebrant .arms path,.style-card .arms path{stroke-width:9.5}
-.shadow{position:absolute;left:50%;bottom:12.2%;width:84px;height:13px;translate:-50% 0;border-radius:50%;background:rgba(0,0,0,.6);filter:blur(7px)}
+.shadow{position:absolute;left:50%;bottom:11.4%;width:76px;height:13px;translate:-50% 0;border-radius:50%;background:rgba(0,0,0,.6);filter:blur(7px)}
 
 /* The shout. Sized by the combo, so a long streak literally gets louder. */
 .shout{position:absolute;left:50%;top:30%;font-family:var(--display);font-size:52px;letter-spacing:.02em;color:var(--gold);text-transform:uppercase;text-shadow:0 0 40px rgba(245,197,24,.7);opacity:0;pointer-events:none;white-space:nowrap}
@@ -166,10 +160,8 @@ body.nav-open{overflow:hidden}
 .style-card{aspect-ratio:3/4;border-radius:18px;border:1px solid var(--line);overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:var(--panel)}
 .style-card:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 28%,var(--tint,rgba(245,197,24,.3)),transparent 62%)}
 .style-card:after{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(transparent,rgba(5,6,10,.9))}
-.style-card figure{position:absolute;left:50%;top:44%;width:52%;translate:-50% -50%;margin:0;opacity:.92}
+.style-card figure{position:absolute;left:50%;top:42%;width:46%;translate:-50% -50%;margin:0;opacity:.92}
 .style-card figure svg{width:100%;height:auto}
-.style-card figure .body{fill:var(--ink)}
-.style-card figure .kit{fill:var(--tint-solid,var(--gold))}
 .style-card b,.style-card small{position:relative;z-index:2}
 .style-card b{font-size:16px;letter-spacing:-.01em}
 .style-card small{display:block;color:var(--muted);font-size:12px;margin-top:5px}
@@ -270,7 +262,7 @@ html.js .reveal.visible{opacity:1;transform:none}
   .hero-actions>.button{width:100%}
   .trust{margin-top:32px;font-size:12.5px;gap:12px 20px}
   .phone{width:min(300px,100%)}
-  .celebrant{width:114px}
+  .celebrant{width:112px}
   .shout{font-size:42px}
   .feature-grid{grid-template-columns:1fr;margin-top:38px}
   .feature,.feature:last-child{grid-column:auto;min-height:0;padding:30px 26px 32px}
