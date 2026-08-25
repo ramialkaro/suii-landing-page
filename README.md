@@ -1,7 +1,7 @@
 # Suii — landing page
 
 The marketing site for [Suii](https://github.com/ramialkaro/suii), the
-celebration app. It ships before the app does.
+celebration app, live at **https://suii.ramialkaro.fi**. It ships before the app does.
 
 The hero is not a screenshot or a video: it is the app's celebration
 rebuilt in the browser. Tap the phone and the figure jumps, turns, lands,
@@ -60,8 +60,15 @@ both do this).
 
 ## Deploying
 
-Netlify, publishing `dist`. Set the domain, then update the privacy policy
-URL in the app's `docs/STORE_LISTING.md` to match.
+Netlify, publishing `dist`, served at https://suii.ramialkaro.fi.
+
+`netlify.toml` carries the build command, the SPA fallback and the
+security headers; `public/_redirects` repeats the fallback so the routes
+keep working if the site is ever moved to a host that only reads that
+file.
+
+The store listing already points at this domain for the privacy, support
+and marketing URLs — see `docs/STORE_LISTING.md` in the app repo.
 
 ## Licence
 
