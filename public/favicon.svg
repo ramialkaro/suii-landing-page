@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#07090d"/>
-  <circle cx="32" cy="30" r="19" fill="none" stroke="#f5c518" stroke-width="2" opacity=".35"/>
-  <!-- Stylized celebrant: chest out, arms down and back, feet apart. -->
-  <g fill="#f5c518">
-    <circle cx="32" cy="17" r="5"/>
-    <path d="M28 23h8l2 13h-4l-1-6-1 6h-4Z"/>
-    <path d="M28.5 24.5 22 33l2.6 2 5.4-6.5ZM35.5 24.5 42 33l-2.6 2-5.4-6.5Z"/>
-    <path d="M30 36h-3l-3 12h4l2.5-8Zm4 0h3l3 12h-4l-2.5-8Z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#07090d" rx="15"/><circle cx="32" cy="30" r="19" fill="none" stroke="#f5c518" stroke-width="2" opacity=".35"/><g fill="#f5c518"><circle cx="32" cy="17" r="5"/><path d="M28 23h8l2 13h-4l-1-6-1 6h-4Z"/><path d="M28.5 24.5 22 33l2.6 2 5.4-6.5ZM35.5 24.5 42 33l-2.6 2-5.4-6.5Z"/><path d="M30 36h-3l-3 12h4l2.5-8Zm4 0h3l3 12h-4l-2.5-8Z"/></g></svg>
